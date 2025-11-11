@@ -27,7 +27,7 @@ def limpar_historico():
         chat_box.insert(tk.END, "Histórico apagado.\n", "bot")
 
 def enviar_para_ia(prompt):
-    API_KEY = "j5jjAYn0OlGmuoGwbU6MZFNqnJKAZZZRQ2xnWIau"  # Chave API aqui!
+    API_KEY = "SUA_API"  # Chave API aqui!
     co = cohere.Client(API_KEY)
 
     try:
@@ -107,5 +107,6 @@ for msg in historico:
     chat_box.insert(tk.END, f"{nome}: {msg['content']}\n", tag)
 chat_box.insert(tk.END, "\n")
 chat_box.see(tk.END)
+
 
 janela.mainloop()
